@@ -7,6 +7,17 @@
 [![marketplace][marketplacebadge]][marketplace]
 ![Project Maintenance][maintenance-shield]
 
+> [!WARNING]
+> **Cette intégration ne fonctionne plus et n'est plus maintenue pour le moment. Il est déconseillé de l'installer ou de continuer à l'utiliser.**
+>
+> Le portail EAU par Agur impose désormais une double authentification (2FA) : à chaque connexion, un code envoyé par e-mail doit être saisi. La session ouverte avec ce code expire au bout de 2 heures, même si elle est utilisée, et je n'ai pas trouvé de moyen officiel de la renouveler sans nouveau code.
+>
+> Il faudrait donc saisir un nouveau code toutes les 2 heures, ce qui est incompatible avec une mise à jour automatique dans Home Assistant.
+>
+> Ce comportement a été constaté sur EAU par Agur. Les portails de Grand Paris Sud et d'Eau de Paris contiennent la même fonction, mais son activation n'y a pas été vérifiée.
+>
+> Si vous utilisez déjà l'intégration, désactivez-la ou supprimez-la : ses tentatives de connexion peuvent déclencher l'envoi de codes par e-mail.
+
 _Intégration pour les providers suivants :_
 
 - [EAU par Agur][eau_agur]
