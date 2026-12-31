@@ -7,6 +7,17 @@
 [![marketplace][marketplacebadge]][marketplace]
 ![Project Maintenance][maintenance-shield]
 
+> [!WARNING]
+> **This integration no longer works and is not maintained for the time being. Installing it or continuing to use it is not recommended.**
+>
+> The EAU par Agur portal now enforces two-factor authentication (2FA): a code sent by email must be entered at every sign-in. The session opened with that code expires after 2 hours, even while in use, and I have not found an official way to renew it without a new code.
+>
+> A new code would therefore be needed every 2 hours, which is incompatible with automatic updates in Home Assistant.
+>
+> This was observed on EAU par Agur. The Grand Paris Sud and Eau de Paris portals contain the same feature, but whether it is enabled there has not been checked.
+>
+> If you already use the integration, disable or remove it: its sign-in attempts may trigger emails containing codes.
+
 _The following providers are supported :_
 
 - [EAU par Agur][eau_agur]
